@@ -1,0 +1,8 @@
+export default function MyAccount() {
+  return (
+    <div className="">
+      <h2 className="font-bold text-4xl mb-8">My account</h2>
+      <p>User info</p>
+    </div>
+  );
+}
